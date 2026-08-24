@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "222a56fc-de9b-40d9-b0e1-6612f8e226e9",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug697-weldtrack02-main\\222a56fc-de9b-40d9-b0e1-6612f8e226e9.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "01ce2ebe-b0ea-4f93-a38d-274f922183d1",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug697-weldtrack02-main\\_claude_main.out.txt"
+}
